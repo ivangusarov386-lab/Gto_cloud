@@ -1,0 +1,31 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Personal data and local exports
+private/
+data/private/
+exports/
+*.sqlite
+*.sqlite3
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
